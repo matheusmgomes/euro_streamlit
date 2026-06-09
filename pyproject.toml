@@ -1,0 +1,10 @@
+[project]
+name = "euro-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mplsoccer>=1.6.1",
+    "streamlit>=1.57.0",
+]
